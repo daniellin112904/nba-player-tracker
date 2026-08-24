@@ -1,0 +1,44 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           Int           @id @default(autoincrement())
+  username     String        @unique
+  password     String
+  savedPlayers SavedPlayer[]
+}
+
+model Player {
+  id           Int           @id @default(autoincrement())
+  name         String
+  age          Float
+  position     String
+  games        Float
+  minutes      Float
+  per          Float
+  ts           Float
+  usg          Float
+  ws           Float
+  bpm          Float
+  vorp         Float
+  points       Float
+  rebounds     Float
+  assists      Float
+  salary       Float
+  savedPlayers SavedPlayer[]
+}
+
+model SavedPlayer {
+  id       Int     @id @default(autoincrement())
+  userId   Int
+  playerId Int
+  notes    String?
+  user     User    @relation(fields: [userId], references: [id])
+  player   Player  @relation(fields: [playerId], references: [id])
+}
