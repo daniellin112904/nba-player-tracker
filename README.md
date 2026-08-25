@@ -2,6 +2,8 @@
 
 Full stack web app for tracking and comparing NBA player stats, with a two player draft minigame. Built with React, Express, Prisma, and PostgreSQL.
 
+Built for CSCI 39548 (Practical Web Development) at Hunter College.
+
 ## Screenshots
 
 **Player comparison**
