@@ -1,4 +1,6 @@
-# NBA Tracker - Backend
+# NBA Player Tracker - Backend
+
+Express + Prisma REST API serving NBA player data, user authentication, and saved player favorites for the NBA Player Tracker app.
 
 ## Getting Started
 
@@ -24,6 +26,8 @@ JWT_SECRET="your_secret_key"
 PORT=5000
 ```
 
+Replace YOUR_PASSWORD with your local PostgreSQL password. JWT_SECRET can be any string you choose, it is only used to sign tokens locally.
+
 4. Run Prisma migrations to set up the database:
 
 ```
@@ -44,8 +48,16 @@ npm run dev
 
 Server runs on http://localhost:5000
 
+## API Routes
+
+- POST /auth/register, POST /auth/login: account creation and JWT login
+- GET /players: list all players, with optional ?search= filter
+- GET /players/draft-pool: random pool of 20 players for the Draft Challenge
+- GET /players/:id: single player
+- GET/POST/PATCH/DELETE /saved: manage the logged in user's saved players and notes (JWT required)
+
 ## Required Environment Variables
 
-- DATABASE_URL — PostgreSQL connection string
-- JWT_SECRET — Secret key for JWT token signing
-- PORT — Port to run the server on (default: 5000)
+- DATABASE_URL: PostgreSQL connection string
+- JWT_SECRET: Secret key for JWT token signing
+- PORT: Port to run the server on (default: 5000)

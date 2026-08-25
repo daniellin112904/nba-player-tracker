@@ -1,16 +1,32 @@
-# React + Vite
+# NBA Player Tracker - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React frontend for the NBA Player Tracker app. Built with Vite and styled with Chakra UI.
 
-Currently, two official plugins are available:
+## Prerequisites
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Node.js
+- The backend server running on http://localhost:5000 (see ../backend)
 
-## React Compiler
+## Installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Install dependencies:
 
-## Expanding the ESLint configuration
+```
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Start the dev server:
+
+```
+npm run dev
+```
+
+The app runs on http://localhost:5173
+
+## Pages
+
+- /register and /login: account creation and authentication
+- /players: searchable table of all 408 players from the 2024-25 season
+- /saved: your favorited players with editable notes
+- /compare: side by side stat comparison between two players
+- /draft: two player Draft Challenge minigame
