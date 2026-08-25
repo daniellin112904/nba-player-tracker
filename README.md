@@ -10,7 +10,7 @@ Full stack web app for tracking and comparing NBA player stats, with a two playe
 
 **Draft Challenge results**
 
-![Draft Challenge results](screenshots/draft-results.png)
+![Draft Challenge results](screenshots/draft_result.png)
 
 ## Features
 
