@@ -2,6 +2,16 @@
 
 Full stack web app for tracking and comparing NBA player stats, with a two player draft minigame. Built with React, Express, Prisma, and PostgreSQL.
 
+## Screenshots
+
+**Player comparison**
+
+![Player comparison](screenshots/compare.png)
+
+**Draft Challenge results**
+
+![Draft Challenge results](screenshots/draft-results.png)
+
 ## Features
 
 - **Player search and browse**: searchable table of all 408 players from the 2024-25 season, including advanced stats (PER, Win Shares, BPM, VORP)
